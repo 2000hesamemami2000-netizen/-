@@ -1,0 +1,8 @@
+{
+  "name": "جنگ جنگل | Jungle War",
+  "description": "بازی استراتژیک کارتی جنگ جنگل با ۶۰ کارت جانوری و افسانه‌ای، ۴ ربات هوشمند و ۵ جام نبرد مستقل",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,63 @@
+import { BotId, BotProfile } from '../types/game';
+
+export const BOTS: Record<BotId, BotProfile> = {
+  FOXLET: {
+    id: 'FOXLET',
+    nameFa: 'روباهک',
+    nameEn: 'FOXLET',
+    difficultyFa: 'آسان',
+    difficultyLevel: 1,
+    titleFa: 'نبردآموز جنگل',
+    descriptionFa: 'مناسب بازیکنان تازه‌کار؛ تصمیم‌گیری ساده‌تر و احتمال اشتباه بیشتر.',
+    optimalProbability: 0.38,
+    decisionTemperature: 14,
+    colorHex: '#FB923C',
+    accentHex: '#FED7AA',
+  },
+  WOLFRIN: {
+    id: 'WOLFRIN',
+    nameFa: 'گرگین',
+    nameEn: 'WOLFRIN',
+    difficultyFa: 'متوسط',
+    difficultyLevel: 2,
+    titleFa: 'شکارچی گله',
+    descriptionFa: 'توانایی تشخیص انتخاب‌های مناسب و عملکرد نسبتاً باثبات.',
+    optimalProbability: 0.58,
+    decisionTemperature: 9,
+    colorHex: '#60A5FA',
+    accentHex: '#BFDBFE',
+  },
+  FALCONIX: {
+    id: 'FALCONIX',
+    nameFa: 'شاهین‌هوش',
+    nameEn: 'FALCONIX',
+    difficultyFa: 'سخت',
+    difficultyLevel: 3,
+    titleFa: 'فرمانده بلندپرواز',
+    descriptionFa: 'تحلیل بهتر کارت‌ها و شرایط دورهای مسابقه با اشتباهات کم.',
+    optimalProbability: 0.78,
+    decisionTemperature: 4.5,
+    colorHex: '#C084FC',
+    accentHex: '#E9D5FF',
+  },
+  DRAGONIX: {
+    id: 'DRAGONIX',
+    nameFa: 'اژدرفراز',
+    nameEn: 'DRAGONIX',
+    difficultyFa: 'بسیار سخت',
+    difficultyLevel: 4,
+    titleFa: 'افسانه شکست‌ناپذیر؟ هرگز!',
+    descriptionFa: 'بهترین سطح تصمیم‌گیری استراتژیک، اما همچنان دارای احتمال خطا و شکست.',
+    optimalProbability: 0.9,
+    decisionTemperature: 2.2,
+    colorHex: '#F43F5E',
+    accentHex: '#FECDD3',
+  },
+};
+
+export const BOT_LIST: BotProfile[] = [
+  BOTS.FOXLET,
+  BOTS.WOLFRIN,
+  BOTS.FALCONIX,
+  BOTS.DRAGONIX,
+];
