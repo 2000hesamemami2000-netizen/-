@@ -6,6 +6,7 @@ import { HistoryView } from './components/history/HistoryView';
 import { HomeView } from './components/home/HomeView';
 import { RulesModal } from './components/rules/RulesModal';
 import { SettingsModal } from './components/settings/SettingsModal';
+import { OfflineIndicator } from './components/pwa/OfflineIndicator';
 import { TournamentHub } from './components/tournaments/TournamentHub';
 import { TournamentView } from './components/tournaments/TournamentView';
 import { BOTS } from './data/bots';
@@ -422,6 +423,7 @@ export default function App() {
         onUpdate={handleUpdateSettings}
         onClose={() => setSettingsOpen(false)}
       />
+      <OfflineIndicator />
     </div>
   );
 }

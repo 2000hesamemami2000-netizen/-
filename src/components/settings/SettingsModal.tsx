@@ -1,6 +1,7 @@
 import React from 'react';
 import { Volume2, VolumeX, X } from 'lucide-react';
 import { BackgroundThemeId, CardFrameThemeId, GameSettings } from '../../types/game';
+import { PWAInstallButton } from '../pwa/PWAInstallButton';
 
 interface SettingsModalProps {
   open: boolean;
@@ -188,6 +189,15 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 </button>
               ))}
             </div>
+          </div>
+
+          {/* Mobile App Install */}
+          <div className="space-y-2.5 rounded-xl border border-white/10 bg-black/30 p-4">
+            <h3 className="text-sm font-bold text-amber-300">نصب اپلیکیشن موبایل (PWA)</h3>
+            <p className="text-xs text-emerald-200/75">
+              بازی را به‌صورت اپلیکیشن مستقل روی گوشی نصب کنید تا تمام‌صفحه و حتی در حالت آفلاین اجرا شود.
+            </p>
+            <PWAInstallButton variant="settings" />
           </div>
         </div>
       </div>

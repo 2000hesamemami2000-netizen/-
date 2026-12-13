@@ -4,6 +4,7 @@ import { BOT_LIST } from '../../data/bots';
 import { CARD_BY_ID, REALM_META } from '../../data/cards';
 import { BotId, CardFrameThemeId, PlayerProgress, RealmId } from '../../types/game';
 import { AnimalCardView } from '../cards/AnimalCard';
+import { PWAInstallButton } from '../pwa/PWAInstallButton';
 
 interface HomeViewProps {
   progress: PlayerProgress;
@@ -80,6 +81,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <BookOpen className="h-4 w-4" />
                 <span>آموزش قوانین</span>
               </button>
+
+              <PWAInstallButton variant="hero" />
             </div>
 
             {/* Player Quick Stats Strip */}
